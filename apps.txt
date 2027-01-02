@@ -1,0 +1,4 @@
+ansim-list 1
+# 안심차단이 하루 한 번 받아 가는 막을 앱 목록입니다. 앱 이름만 있습니다.
+# 종류(stock 주식·코인 / bank 은행 / card 카드 / score 스포츠 점수)  name 앱이름  또는  app 고유번호
+stock app com.miraeasset.trade
